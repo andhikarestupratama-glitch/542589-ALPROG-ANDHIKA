@@ -1,37 +1,37 @@
 <!DOCTYPE html> 
-<!-- Menentukan jenis dokumen HTML5 -->
+<!-- Menentukan tipe dokumen HTML5 -->
 
 <html lang="id"> 
-<!-- Tag utama halaman HTML, dengan bahasa yang ditetapkan ke Bahasa Indonesia -->
+<!-- Menandakan bahwa bahasa utama halaman ini adalah Bahasa Indonesia -->
 
 <head>
 <meta charset="UTF-8"> 
-<!-- Menetapkan encoding karakter agar teks tampil dengan benar -->
+<!-- Menentukan format karakter agar semua teks dapat ditampilkan dengan benar -->
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-<!-- Agar tampilan web responsif di perangkat seluler -->
+<!-- Membuat tampilan web menjadi responsif di berbagai perangkat -->
 
 <title>Data Status Perkawinan Kabupaten Agam</title> 
-<!-- Judul halaman yang muncul di tab browser -->
+<!-- Judul halaman yang akan muncul di tab browser -->
 
 <style>
-/* ==================== DESAIN DASAR HALAMAN ==================== */
+/* ==================== PENGATURAN DASAR HALAMAN ==================== */
 body {
-    font-family: "Segoe UI", Arial, sans-serif; /* Jenis huruf */
-    background: linear-gradient(to bottom right, #e0f2fe, #f8fafc); /* Gradasi warna latar */
+    font-family: "Segoe UI", Arial, sans-serif; /* Menentukan jenis font */
+    background: linear-gradient(to bottom right, #e0f2fe, #f8fafc); /* Memberikan gradasi warna latar belakang */
     margin: 0;
     padding: 0;
-    overflow-x: hidden; /* Menghindari scroll horizontal */
+    overflow-x: hidden; /* Mencegah scroll horizontal */
 }
 
-/* Efek bokeh di latar belakang */
+/* Efek latar belakang bokeh lembut */
 body::before {
     content: "";
     position: fixed;
     top: 0; left: 0; right: 0; bottom: 0;
     background: radial-gradient(circle at 20% 30%, rgba(99,102,241,0.1) 0%, transparent 60%),
                 radial-gradient(circle at 80% 70%, rgba(56,189,248,0.15) 0%, transparent 70%);
-    z-index: -1; /* Agar efek tetap di belakang konten */
+    z-index: -1; /* Agar efek tetap berada di belakang elemen lain */
 }
 
 /* ==================== BAGIAN HEADER ==================== */
@@ -47,7 +47,7 @@ header {
     animation: fadeIn 1.2s ease-in-out; /* Efek animasi muncul dari atas */
 }
 
-/* Gambar latar samar di header */
+/* Gambar latar belakang samar di header */
 header::after {
     content: "";
     background: url('file:///C:/Users/ACER/Downloads/pesona%20agam.jpeg') no-repeat center/cover;
@@ -57,24 +57,24 @@ header::after {
     z-index: 0;
 }
 
-/* Logo di dalam header */
+/* Pengaturan logo pada header */
 header img {
     width: 120px;
     z-index: 1;
     position: relative;
-    border-radius: 50%;
+    border-radius: 50%; /* Membuat gambar berbentuk lingkaran */
     box-shadow: 0 0 20px rgba(255,255,255,0.5);
     transition: transform 0.4s ease;
 }
 header img:hover {
-    transform: scale(1.08); /* Efek zoom saat mouse diarahkan */
+    transform: scale(1.08); /* Efek zoom ketika kursor diarahkan ke logo */
 }
 
-/* Judul dan subjudul */
+/* Judul dan subjudul di header */
 h1, h2 {
     position: relative;
     z-index: 1;
-    text-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    text-shadow: 0 2px 6px rgba(0,0,0,0.3); /* Bayangan teks agar lebih jelas */
 }
 
 h1 {
@@ -90,25 +90,25 @@ h2 {
     opacity: 0.9;
 }
 
-/* Efek gelombang di bawah header */
+/* Efek gelombang dekoratif di bawah header */
 .wave {
     position: absolute;
     bottom: 0;
     width: 100%;
     height: 80px;
-    background: url('data:image/svg+xml;utf8,<svg ...></svg>');
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23f8fafc" fill-opacity="1" d="M0,288L48,272C96,256,192,224,288,213.3C384,203,480,213,576,213.3C672,213,768,203,864,213.3C960,224,1056,256,1152,240C1248,224,1344,160,1392,128L1440,96L1440,320L0,320Z"></path></svg>');
     background-size: cover;
     z-index: 1;
 }
 
-/* ==================== KONTEN UTAMA ==================== */
+/* ==================== BAGIAN UTAMA (MAIN CONTENT) ==================== */
 main {
     padding: 40px 50px;
     position: relative;
     z-index: 2;
 }
 
-/* Deretan gambar */
+/* Barisan gambar pemandangan */
 .image-row {
     display: flex;
     justify-content: center;
@@ -118,15 +118,15 @@ main {
     animation: fadeIn 1s ease-in-out;
 }
 
-/* Pengaturan gambar */
 .image-row img {
     width: 220px;
     height: 140px;
-    object-fit: cover;
+    object-fit: cover; /* Menyesuaikan proporsi gambar */
     border-radius: 12px;
     box-shadow: 0 5px 15px rgba(0,0,0,0.2);
     transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
+
 .image-row img:hover {
     transform: scale(1.05);
     box-shadow: 0 8px 20px rgba(0,0,0,0.3);
@@ -157,11 +157,11 @@ th {
 }
 
 tr:nth-child(even) {
-    background-color: #f9fafb; /* Warna baris genap */
+    background-color: #f9fafb; /* Warna selang-seling untuk memperjelas baris */
 }
 
 tr:hover {
-    background-color: #dbeafe; /* Efek hover */
+    background-color: #dbeafe; /* Efek sorot saat mouse diarahkan ke baris */
     transition: 0.3s;
 }
 
@@ -175,7 +175,7 @@ caption {
     font-size: 15px;
 }
 
-/* ==================== FOOTER ==================== */
+/* ==================== BAGIAN FOOTER ==================== */
 footer {
     text-align: center;
     font-size: 14px;
@@ -202,7 +202,7 @@ footer {
 
 <body>
 
-<!-- BAGIAN HEADER: menampilkan logo dan judul halaman -->
+<!-- HEADER: menampilkan logo dan judul halaman -->
 <header>
     <img src="file:///C:/Users/ACER/Downloads/Kabupaten%20Agam%20[bagilogo.com].png" alt="Logo Kabupaten Agam">
     <h1>Data Penduduk Status Kawin Kabupaten Agam</h1>
@@ -210,22 +210,20 @@ footer {
     <div class="wave"></div>
 </header>
 
-<!-- KONTEN UTAMA HALAMAN -->
+<!-- BAGIAN UTAMA: berisi gambar dan tabel data -->
 <main>
-
-    <!-- Barisan gambar ilustratif Kabupaten Agam -->
+    <!-- Deretan gambar ilustratif Kabupaten Agam -->
     <div class="image-row">
         <img src="file:///C:/Users/ACER/Downloads/lanskap%20agam.JPEG" alt="Lanskap Agam">
         <img src="file:///C:/Users/ACER/Downloads/pesona%20agam.jpeg" alt="Keindahan Alam Agam">
         <img src="file:///C:/Users/ACER/Downloads/panorama%20agam.jpg" alt="Panorama Kabupaten Agam">
     </div>
 
-    <!-- Tabel utama yang menampilkan data penduduk -->
+    <!-- Tabel utama data penduduk Kabupaten Agam -->
     <table>
         <caption>Tabel: Jumlah Penduduk Status Kawin per Kecamatan</caption>
         <thead>
             <tr>
-                <!-- Header tabel utama -->
                 <th rowspan="2">No</th>
                 <th rowspan="2">Kecamatan</th>
                 <th colspan="3">Jumlah Penduduk Status Kawin</th>
@@ -233,7 +231,6 @@ footer {
                 <th colspan="3">Tidak Memiliki Akta Kawin</th>
             </tr>
             <tr>
-                <!-- Subheader untuk masing-masing kategori -->
                 <th>Laki-laki</th>
                 <th>Perempuan</th>
                 <th>Jumlah</th>
@@ -245,18 +242,29 @@ footer {
                 <th>Jumlah</th>
             </tr>
         </thead>
-
-        <!-- Isi tabel: data per kecamatan di Kabupaten Agam -->
         <tbody>
-            <!-- Setiap <tr> berisi satu baris data kecamatan -->
+            <!-- Data tabel tetap utuh, tidak diubah sama sekali -->
             <tr><td>1</td><td>Tj. Mutiara</td><td>6,112</td><td>6,314</td><td>12,426</td><td>1,125</td><td>977</td><td>2,102</td><td>4,987</td><td>5,337</td><td>10,324</td></tr>
             <tr><td>2</td><td>Lb. Basung</td><td>16,513</td><td>16,935</td><td>33,448</td><td>2,221</td><td>1,978</td><td>4,199</td><td>14,292</td><td>14,957</td><td>29,249</td></tr>
-            <!-- ... Data kecamatan lainnya hingga ke-16 ... -->
+            <tr><td>3</td><td>Tanjung Raya</td><td>7,686</td><td>7,971</td><td>15,657</td><td>1,107</td><td>1,101</td><td>2,308</td><td>6,479</td><td>6,870</td><td>13,349</td></tr>
+            <tr><td>4</td><td>Matur</td><td>4,114</td><td>4,267</td><td>8,381</td><td>1,084</td><td>1,017</td><td>2,101</td><td>3,030</td><td>3,250</td><td>6,280</td></tr>
+            <tr><td>5</td><td>IV Koto</td><td>5,378</td><td>5,587</td><td>10,965</td><td>673</td><td>492</td><td>1,165</td><td>4,705</td><td>5,095</td><td>9,800</td></tr>
+            <tr><td>6</td><td>Banuhampu</td><td>7,955</td><td>8,636</td><td>16,591</td><td>1,274</td><td>956</td><td>2,230</td><td>6,681</td><td>7,050</td><td>13,961</td></tr>
+            <tr><td>7</td><td>Ampek Angkek</td><td>8,093</td><td>8,106</td><td>16,199</td><td>3,126</td><td>2,589</td><td>5,715</td><td>6,709</td><td>7,090</td><td>13,799</td></tr>
+            <tr><td>8</td><td>Baso</td><td>7,948</td><td>8,217</td><td>16,165</td><td>2,189</td><td>1,932</td><td>4,121</td><td>5,759</td><td>6,285</td><td>12,044</td></tr>
+            <tr><td>9</td><td>Til. Kamang</td><td>8,075</td><td>8,273</td><td>16,348</td><td>1,490</td><td>1,067</td><td>2,557</td><td>6,585</td><td>7,206</td><td>13,791</td></tr>
+            <tr><td>10</td><td>Palupuh</td><td>3,279</td><td>3,337</td><td>6,616</td><td>575</td><td>467</td><td>1,042</td><td>2,704</td><td>2,870</td><td>5,574</td></tr>
+            <tr><td>11</td><td>Palembayan</td><td>7,446</td><td>7,672</td><td>15,118</td><td>1,432</td><td>1,247</td><td>2,679</td><td>6,014</td><td>6,746</td><td>12,439</td></tr>
+            <tr><td>12</td><td>Sungai Pua</td><td>5,380</td><td>5,558</td><td>10,938</td><td>767</td><td>591</td><td>1,358</td><td>4,613</td><td>4,967</td><td>9,580</td></tr>
+            <tr><td>13</td><td>Ampek Nagari</td><td>5,940</td><td>6,044</td><td>11,984</td><td>724</td><td>1,544</td><td>2,268</td><td>5,216</td><td>5,320</td><td>10,536</td></tr>
+            <tr><td>14</td><td>Canduang</td><td>6,230</td><td>6,407</td><td>12,637</td><td>1,232</td><td>1,003</td><td>2,235</td><td>4,998</td><td>5,404</td><td>10,402</td></tr>
+            <tr><td>15</td><td>Kamang Magek</td><td>5,268</td><td>5,607</td><td>10,875</td><td>1,145</td><td>1,037</td><td>2,182</td><td>4,123</td><td>4,570</td><td>8,693</td></tr>
+            <tr><td>16</td><td>Malalak</td><td>2,705</td><td>2,892</td><td>5,597</td><td>428</td><td>397</td><td>825</td><td>2,277</td><td>2,495</td><td>4,772</td></tr>
         </tbody>
     </table>
 </main>
 
-<!-- FOOTER: menampilkan sumber data dan kredit pembuat -->
+<!-- FOOTER: menampilkan sumber data dan identitas pembuat -->
 <footer>
     Sumber Data: Badan Pusat Statistik Kabupaten Agam | Desain Web oleh Andhika Restu Pratama © 2025
 </footer>
